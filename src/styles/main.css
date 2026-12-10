@@ -396,6 +396,8 @@ section[id], #frentes { scroll-margin-top: var(--header-h); }
    descriptor set at 7/6 of the logotype height, gap of half that height. */
 .unit { display: flex; align-items: center; gap: 7px; line-height: 1; padding: 3px 0; color: var(--paper); font-weight: 400; }
 .unit svg { width: 56px; height: 14px; flex-shrink: 0; }
+a.unit { text-decoration: none; }
+a.unit:hover span:last-child, a.unit:focus-visible span:last-child { text-decoration: underline; text-underline-offset: 3px; }
 .site-footer__legal { font-size: 14px; line-height: 1.5; color: var(--mute); }
 .site-footer__copy { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; }
 .site-footer__wordmark { width: 100%; height: auto; margin-bottom: -2px; }

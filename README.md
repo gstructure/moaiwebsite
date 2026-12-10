@@ -5,10 +5,13 @@ Static website for **MOAI** (brand of SUCOSTRUCT S.A.S. B.I.C., Guayaquil). Plai
 ## Project structure
 
 ```
-index.html               The page (all copy and markup, SEO / Open Graph / JSON-LD tags)
+index.html               Home page (all copy and markup, SEO / Open Graph / JSON-LD tags)
+construccion/index.html  MOAI Construcción page, served at /construccion (built to dist/construccion/index.html)
 src/
   styles/main.css        Design tokens, layout, components, responsive rules (breakpoint: 900px)
   scripts/main.js        Menu, hero "frentes" tower, FAQ accordion, carousel, scroll reveal
+  styles/construccion.css, scripts/construccion.js   Styles and tabs/WhatsApp form for /construccion
+  assets/construccion/   Logos and team photos for /construccion
   assets/fonts/          Self-hosted WOFF2 fonts (Archivo, Instrument Serif, JetBrains Mono, Bricolage Grotesque)
   assets/images/         Optimized WebP photos in two sizes each (served via srcset)
 public/                  Copied as-is to the site root: favicons, og-image.jpg, robots.txt, sitemap.xml, llms.txt, 404.html
@@ -158,6 +161,7 @@ The site already ships with everything search engines and social platforms need 
 ## Notes
 
 - **Domain:** canonical URL, Open Graph tags, `robots.txt` and `sitemap.xml` assume `https://www.moai.ec`. If the domain changes, update `index.html`, `public/robots.txt`, `public/sitemap.xml` and `public/llms.txt`.
-- **Editing copy:** all text lives in `index.html`. The FAQ also appears in the `FAQPage` JSON-LD block in `<head>`; keep both in sync.
+- **New pages:** add the HTML file to `build.rollupOptions.input` in `vite.config.js` and its URL to `public/sitemap.xml`. On Option B (S3 + CloudFront), a URL without a trailing slash such as `/construccion` needs a CloudFront Function that appends `/index.html`; Amplify handles it on its own.
+- **Editing copy:** home text lives in `index.html`, construction text in `construccion/index.html`. The FAQ also appears in the `FAQPage` JSON-LD block in `<head>`; keep both in sync.
 - **Images:** photos are pre-optimized WebP. To replace one, export it at the same widths (see file names in `src/assets/images/`) and keep the file names, or update the `src`/`srcset` in `index.html`.
 - **Accessibility / motion:** animations are disabled for visitors with `prefers-reduced-motion`; content stays readable with JavaScript turned off.
