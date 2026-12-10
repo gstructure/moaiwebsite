@@ -1,15 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.moai.ec/</loc>
     <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <image:image><image:loc>https://www.moai.ec/og-image.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moai.ec/construccion/</loc>
     <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <image:image><image:loc>https://www.moai.ec/images/jose-suco-calle.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moai.ec/tecnologia/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://www.moai.ec/og-tecnologia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moai.ec/equipo/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://www.moai.ec/images/guillermo-suco.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.moai.ec/images/jose-suco-calle.jpg</image:loc></image:image>
   </url>
 </urlset>

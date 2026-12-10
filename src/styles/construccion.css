@@ -40,7 +40,7 @@ h2.t{font-size:clamp(32px,4.4vw,52px);margin:10px 0 40px;max-width:760px}
 .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:2px solid var(--b)}
 .tab{all:unset;cursor:pointer;padding:22px 24px;border-top:4px solid transparent;background:transparent}
 .tab:focus-visible{outline:3px solid var(--e);outline-offset:-3px}
-.tab .n{opacity:.6}.tab h3{font-size:clamp(24px,3vw,36px);margin-top:4px}
+.tab .n{opacity:.66}.tab h3{font-size:clamp(24px,3vw,36px);margin-top:4px}
 .tab[aria-selected=true]{background:var(--b);color:var(--h);border-top-color:var(--ed)}
 .panel{display:none;grid-template-columns:.8fr 1.2fr;gap:48px;padding:40px 24px;background:var(--s1)}
 .panel.on{display:grid}.panel.d{background:var(--b);color:var(--h)}

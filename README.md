@@ -6,15 +6,17 @@ Static website for **MOAI** (brand of SUCOSTRUCT S.A.S. B.I.C., Guayaquil). Plai
 
 ```
 index.html               Home page (all copy and markup, SEO / Open Graph / JSON-LD tags)
-construccion/index.html  MOAI Construcción page, served at /construccion/ (built to dist/construccion/index.html)
+construccion/index.html  MOAI Construcción, served at /construccion/ (own stylesheet: src/styles/construccion.css)
+tecnologia/index.html    MOAI Tecnología (KAIRON, Ahú), served at /tecnologia/
+equipo/index.html        Equipo (Guillermo Suco, José Suco Calle), served at /equipo/
 src/
   styles/main.css        Design tokens, layout, components, responsive rules (breakpoint: 900px)
   scripts/main.js        Menu, hero "frentes" tower, FAQ accordion, carousel, scroll reveal
   styles/construccion.css, scripts/construccion.js   Styles and tabs/WhatsApp form for /construccion
-  assets/construccion/   Logos and team photos for /construccion
+  assets/logos/          MOAI and Ahú logo SVGs
   assets/fonts/          Self-hosted WOFF2 fonts (Archivo, Instrument Serif, JetBrains Mono, Bricolage Grotesque)
   assets/images/         Optimized WebP photos in two sizes each (served via srcset)
-public/                  Copied as-is to the site root: favicons, og-image.jpg, robots.txt, sitemap.xml, llms.txt, 404.html
+public/                  Copied as-is to the site root: favicons, og-*.jpg (one share image per page), images/ (stable photo URLs for structured data), robots.txt, sitemap.xml, llms.txt, 404.html
 infra/cloudformation.yml S3 + CloudFront stack
 scripts/deploy.sh        Uploads dist/ to S3 with correct cache headers and invalidates CloudFront
 amplify.yml              Build settings for AWS Amplify Hosting
@@ -162,6 +164,7 @@ The site already ships with everything search engines and social platforms need 
 
 - **Domain:** canonical URL, Open Graph tags, `robots.txt` and `sitemap.xml` assume `https://www.moai.ec`. If the domain changes, update `index.html`, `public/robots.txt`, `public/sitemap.xml` and `public/llms.txt`.
 - **New pages:** add the HTML file to `build.rollupOptions.input` in `vite.config.js` and its URL to `public/sitemap.xml`. On Option B (S3 + CloudFront), a URL without a trailing slash such as `/construccion` needs a CloudFront Function that appends `/index.html`; Amplify answers it with a 301 to `/construccion/`, so canonical and links use the trailing slash.
-- **Editing copy:** home text lives in `index.html`, construction text in `construccion/index.html`. The FAQ also appears in the `FAQPage` JSON-LD block in `<head>`; keep both in sync.
+- **Editing copy:** each page's text lives in its own `index.html`. Header and footer are repeated in every page except `/construccion/`, which has its own design; a nav change must be made in each file.
+- **Structured data per page:** home = Organization, WebSite, WebPage, FAQPage; `/construccion/` = GeneralContractor with its three services and address; `/tecnologia/` = SoftwareApplication for KAIRON and Ahú; `/equipo/` = AboutPage with both Person entries. People and products use fixed `@id`s (`/equipo/#guillermo-suco`, `/tecnologia/#ahu`…) so pages reference each other; keep them stable. The FAQ also appears in the `FAQPage` JSON-LD block in `<head>`; keep both in sync.
 - **Images:** photos are pre-optimized WebP. To replace one, export it at the same widths (see file names in `src/assets/images/`) and keep the file names, or update the `src`/`srcset` in `index.html`.
 - **Accessibility / motion:** animations are disabled for visitors with `prefers-reduced-motion`; content stays readable with JavaScript turned off.
