@@ -291,6 +291,8 @@ section[id], #frentes { scroll-margin-top: var(--header-h); }
 .faq__icon { font-family: var(--font-mono); font-size: 22px; flex-shrink: 0; width: 24px; text-align: center; }
 .faq__icon::before { content: '+'; }
 .faq__button[aria-expanded='true'] .faq__icon::before { content: '–'; }
+.faq__link { color: var(--escoria-texto); font-weight: 600; }
+.faq__link:hover { color: var(--ink); }
 .faq__panel { padding: 0 40px 24px 0; font-size: 17px; line-height: 1.6; color: var(--ink-2); text-wrap: pretty; }
 
 /* 07 Contacto */
