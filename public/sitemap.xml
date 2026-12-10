@@ -21,4 +21,8 @@
     <image:image><image:loc>https://www.moai.ec/images/guillermo-suco.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.moai.ec/images/jose-suco-calle.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://www.moai.ec/contacto/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
 </urlset>

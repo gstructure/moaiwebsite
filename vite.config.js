@@ -1,7 +1,7 @@
 import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
 
-// Static multi-page build (home, /construccion, /tecnologia, /equipo). Output goes to dist/ with content-hashed assets
+// Static multi-page build (home, /construccion, /tecnologia, /equipo, /contacto). Output goes to dist/ with content-hashed assets
 // (dist/assets/*) that can be cached forever on S3/CloudFront or Amplify.
 export default defineConfig({
   build: {
@@ -14,6 +14,7 @@ export default defineConfig({
         construccion: resolve(import.meta.dirname, 'construccion/index.html'),
         tecnologia: resolve(import.meta.dirname, 'tecnologia/index.html'),
         equipo: resolve(import.meta.dirname, 'equipo/index.html'),
+        contacto: resolve(import.meta.dirname, 'contacto/index.html'),
       },
     },
   },

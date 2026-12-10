@@ -9,6 +9,7 @@ index.html               Home page (all copy and markup, SEO / Open Graph / JSON
 construccion/index.html  MOAI Construcción, served at /construccion/ (own stylesheet: src/styles/construccion.css)
 tecnologia/index.html    MOAI Tecnología (KAIRON, Ahú), served at /tecnologia/
 equipo/index.html        Equipo (Guillermo Suco, José Suco Calle), served at /equipo/
+contacto/index.html      General contact form (opens WhatsApp with the message; script: src/scripts/contacto.js)
 src/
   styles/header.css      Shared header and mobile menu (all pages)
   styles/main.css        Design tokens, layout, components, responsive rules (breakpoint: 900px)
@@ -165,7 +166,7 @@ The site already ships with everything search engines and social platforms need 
 
 - **Domain:** canonical URL, Open Graph tags, `robots.txt` and `sitemap.xml` assume `https://www.moai.ec`. If the domain changes, update `index.html`, `public/robots.txt`, `public/sitemap.xml` and `public/llms.txt`.
 - **New pages:** add the HTML file to `build.rollupOptions.input` in `vite.config.js` and its URL to `public/sitemap.xml`. On Option B (S3 + CloudFront), a URL without a trailing slash such as `/construccion` needs a CloudFront Function that appends `/index.html`; Amplify answers it with a 301 to `/construccion/`, so canonical and links use the trailing slash.
-- **Header:** identical on every page (Inicio · Coaching · Construcción · Tecnología · Equipo · Conversemos); styles in `src/styles/header.css`, imported by both `main.css` and `construccion.css`; the mobile menu script is `src/scripts/main.js`. The markup is repeated in each `index.html`, so a menu change must be made in all four files; mark the current page with `aria-current="page"`.
+- **Header:** identical on every page (Inicio · Coaching · Construcción · Tecnología · Equipo + button). The button is "Conversemos" → `/contacto/` everywhere except `/construccion/`, where it reads "Solicitar visita técnica" → its own form (`#contacto`). `/contacto/?tema=coaching` (or consultoria, tecnologia, productos, diseno, construccion, otro) preselects the topic. Header styles in `src/styles/header.css`, imported by both `main.css` and `construccion.css`; the mobile menu script is `src/scripts/main.js`. The markup is repeated in each `index.html`, so a menu change must be made in all four files; mark the current page with `aria-current="page"`.
 - **Editing copy:** each page's text lives in its own `index.html`. The footer is shared by home, `/tecnologia/` and `/equipo/`; `/construccion/` keeps its own footer design.
 - **Structured data per page:** home = Organization, WebSite, WebPage, FAQPage; `/construccion/` = GeneralContractor with its three services and address; `/tecnologia/` = SoftwareApplication for KAIRON and Ahú; `/equipo/` = AboutPage with both Person entries. People and products use fixed `@id`s (`/equipo/#guillermo-suco`, `/tecnologia/#ahu`…) so pages reference each other; keep them stable. The FAQ also appears in the `FAQPage` JSON-LD block in `<head>`; keep both in sync.
 - **Images:** photos are pre-optimized WebP. To replace one, export it at the same widths (see file names in `src/assets/images/`) and keep the file names, or update the `src`/`srcset` in `index.html`.
