@@ -1,3 +1,4 @@
+@import './header.css';
 /* MOAI Construcción (/construccion). Design CSS kept as delivered;
    only the Google Fonts import is replaced by the site's self-hosted fonts. */
 @font-face{font-family:'Archivo';font-style:normal;font-weight:400 900;font-stretch:62% 125%;font-display:swap;src:url('../assets/fonts/archivo-variable-latin.woff2') format('woff2')}
@@ -14,11 +15,6 @@ section{padding:88px 0}
 a{color:inherit}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--e);color:var(--h);text-decoration:none;font-weight:700;padding:15px 24px;border:0;cursor:pointer;font:inherit;font-weight:700}
 .btn:hover{background:var(--b)}.btn.o{background:transparent;border:1.5px solid currentColor}.btn.o:hover{background:var(--h);color:var(--b)}
-nav{position:sticky;top:0;z-index:20;background:rgba(28,23,20,.96);color:var(--h)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
-nav .l{display:flex;align-items:center;gap:12px}nav .l img{height:24px}nav .l span{font-size:15px}
-nav .m{display:flex;gap:26px;font-size:14px}nav .m a{text-decoration:none;color:#d9d2c7}nav .m a:hover{color:#fff}
-nav .btn{padding:10px 16px;font-size:14px}
 .hero{background:var(--b);color:var(--h);padding:96px 0 0;overflow:hidden;position:relative}
 .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
 .hero h1{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-stretch:100%;letter-spacing:-.01em;font-size:clamp(46px,7vw,92px);line-height:.98}
@@ -85,9 +81,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer .id{color:var(--h);font-weight:800;font-size:16px}
 .wafab{position:fixed;right:18px;bottom:18px;z-index:30;display:none;background:var(--e);color:var(--h);padding:14px 18px;text-decoration:none;font-weight:700;box-shadow:0 6px 20px #0006}
 @media(max-width:860px){
- nav .l span{display:none}nav .btn{padding:9px 12px;font-size:13px}
  .wrap>*{min-width:0}select,input,textarea{width:100%;max-width:100%}.cta .wa b{font-size:28px}
- section{padding:60px 0}nav .m{display:none}
+ section{padding:60px 0}
  .hero .wrap,.pink .wrap,.anchor .wrap,.panel.on,.people,.cta .wrap{grid-template-columns:1fr}
  .hero img.sym{position:absolute;right:-30px;top:20px;height:200px;opacity:.18}.hero .cta{padding-bottom:56px}
  .anchor .v{height:1px;width:100%;align-self:auto}.pink .wrap{gap:14px}

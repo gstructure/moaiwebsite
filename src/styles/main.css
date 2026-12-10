@@ -4,6 +4,8 @@
    Breakpoint: 900px switches the single column into the 12-column grid.
    ========================================================================== */
 
+@import './header.css';
+
 /* 1. Fonts (self-hosted, latin subset) ------------------------------------ */
 @font-face {
   font-family: 'Archivo';
@@ -84,11 +86,6 @@ button { font: inherit; }
 ::selection { background: var(--escoria); color: var(--paper); }
 :focus-visible { outline: 2px solid var(--escoria); outline-offset: 3px; }
 
-.skip-link {
-  position: absolute; left: 12px; top: -80px; z-index: 40;
-  background: var(--paper); color: var(--ink); padding: 12px 16px; font-weight: 700; text-decoration: none;
-}
-.skip-link:focus { top: 12px; color: var(--ink); }
 
 /* 3. Layout helpers ------------------------------------------------------- */
 .container { max-width: 1520px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
@@ -108,49 +105,7 @@ section[id], #frentes { scroll-margin-top: var(--header-h); }
 [data-reveal].reveal-init { opacity: 0; transform: translateY(32px); transition: opacity 800ms var(--ease), transform 800ms var(--ease); }
 [data-reveal].reveal-init.is-visible { opacity: 1; transform: none; }
 
-/* 4. Header --------------------------------------------------------------- */
-.site-header {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 30;
-  background: rgba(28, 23, 20, 0.9); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-}
-.site-header__bar {
-  max-width: 1520px; margin: 0 auto; padding: 0 var(--gutter); height: var(--header-h);
-  display: flex; align-items: center; justify-content: space-between; gap: 24px;
-}
-.site-header__logo { display: flex; align-items: center; min-height: 44px; }
-/* Brand manual: the horizontal signature is never shown narrower than 120px. */
-.site-header__logo svg { width: 120px; height: auto; }
-
-.nav-desktop { display: none; align-items: center; gap: clamp(18px, 2.4vw, 36px); }
-.nav-desktop__link, .nav-desktop__cta {
-  font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none;
-}
-.nav-desktop__link { color: var(--soft); padding: 14px 0; transition: color 200ms; }
-.nav-desktop__link:hover { color: var(--paper); }
-.nav-desktop__cta {
-  color: var(--paper); border: 1.5px solid var(--paper); min-height: 44px; padding: 0 18px;
-  display: flex; align-items: center; transition: background 200ms, color 200ms;
-}
-.nav-desktop__cta:hover { background: var(--paper); color: var(--ink); }
-
-.menu-toggle {
-  background: transparent; border: 1.5px solid var(--paper); color: var(--paper);
-  min-width: 48px; min-height: 48px; padding: 0 14px; cursor: pointer;
-  font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.08em;
-}
-.nav-mobile {
-  border-top: 1px solid var(--ink-2); background: var(--ink); padding: 8px var(--gutter) 24px;
-  display: flex; flex-direction: column; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); overflow-y: auto;
-}
-.nav-mobile__link {
-  color: var(--paper); text-decoration: none; font-size: 40px; font-weight: 800; font-stretch: 125%;
-  letter-spacing: -0.04em; padding: 14px 0; border-bottom: 1px solid var(--ink-2);
-}
-.nav-mobile__cta {
-  margin-top: 28px; background: var(--escoria); color: var(--paper); text-decoration: none; font-size: 19px; font-weight: 700;
-  min-height: 56px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;
-}
-.nav-mobile__cta:hover, .nav-mobile__cta:focus, .nav-mobile__cta:active { color: var(--paper); }
+/* 4. Header: see header.css (shared by every page, including /construccion/) */
 
 /* 5. Sections ------------------------------------------------------------- */
 
@@ -379,6 +334,7 @@ a.unit:hover span:last-child, a.unit:focus-visible span:last-child { text-decora
 .page-intro__inner { padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(40px, 5vw, 72px); display: flex; flex-direction: column; gap: 28px; }
 .page-intro__title { font-weight: 800; font-stretch: 125%; letter-spacing: -0.05em; font-size: clamp(52px, 8vw, 128px); line-height: 0.88; max-width: 1100px; text-wrap: balance; }
 .page-intro__title--tech { font-size: clamp(48px, 7.4vw, 118px); line-height: 0.9; }
+@media (max-width: 899px) { .page-intro__title--tech { font-size: min(48px, 10.8vw); } }
 .page-intro__lede { font-size: clamp(19px, 1.6vw, 23px); line-height: 1.45; color: var(--soft); max-width: 640px; text-wrap: pretty; }
 
 .person__grid { padding-top: clamp(40px, 5vw, 80px); padding-bottom: clamp(40px, 5vw, 80px); row-gap: 40px; align-items: start; }
@@ -481,8 +437,6 @@ a.unit:hover span:last-child, a.unit:focus-visible span:last-child { text-decora
   .only-desktop { display: inline; }
   .only-mobile { display: none; }
 
-  .nav-desktop { display: flex; }
-  .menu-toggle, .nav-mobile { display: none; }
 
   .hero__grid { min-height: calc(100vh - var(--header-h)); }
   .hero__left { grid-column: 1 / span 6; padding-top: 24px; }
