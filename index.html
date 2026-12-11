@@ -1,341 +1,124 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MOAI · Consultoría, tecnología, diseño y construcción en Guayaquil</title>
-  <meta name="description" content="MOAI en Guayaquil, Ecuador: consultoría empresarial y coaching, software e inteligencia artificial, arquitectura y construcción. Ideas con peso.">
-  <meta name="author" content="MOAI · SUCOSTRUCT S.A.S. B.I.C.">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-  <meta name="theme-color" content="#1c1714">
-  <meta name="color-scheme" content="dark">
-  <meta name="geo.region" content="EC-G">
-  <meta name="geo.placename" content="Guayaquil">
-  <link rel="canonical" href="https://www.moai.ec/">
-  <link rel="alternate" hreflang="es" href="https://www.moai.ec/">
-  <link rel="alternate" hreflang="x-default" href="https://www.moai.ec/">
-
-  <!-- Open Graph: WhatsApp, LinkedIn, Facebook -->
-  <meta property="og:site_name" content="MOAI">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_EC">
-  <meta property="og:url" content="https://www.moai.ec/">
-  <meta property="og:title" content="MOAI · Ideas con peso.">
-  <meta property="og:description" content="Consultoría, tecnología, diseño y construcción pensados desde las personas. Guayaquil, Ecuador.">
-  <meta property="og:image" content="https://www.moai.ec/og-image.jpg">
-  <meta property="og:image:secure_url" content="https://www.moai.ec/og-image.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="MOAI · Ideas con peso. Símbolo de MOAI sobre fondo basalto.">
-
-  <!-- Twitter / X card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MOAI · Ideas con peso.">
-  <meta name="twitter:description" content="Consultoría, tecnología, diseño y construcción pensados desde las personas. Guayaquil, Ecuador.">
-  <meta name="twitter:image" content="https://www.moai.ec/og-image.jpg">
-  <meta name="twitter:image:alt" content="MOAI · Ideas con peso. Símbolo de MOAI sobre fondo basalto.">
-
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" href="/src/assets/fonts/archivo-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/src/assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/src/styles/main.css">
-
-  <!-- Structured data: Organization, Person, WebSite, WebPage, FAQPage -->
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.moai.ec/#organization","name":"MOAI","alternateName":"MOAI Ecuador","legalName":"SUCOSTRUCT S.A.S. B.I.C.","url":"https://www.moai.ec/","slogan":"Ideas con peso.","description":"MOAI es la marca comercial de SUCOSTRUCT S.A.S. B.I.C., una sociedad con sede en Guayaquil, Ecuador. Desarrolla soluciones en cuatro frentes: consultoría, tecnología, diseño y construcción.","logo":{"@type":"ImageObject","@id":"https://www.moai.ec/#logo","url":"https://www.moai.ec/android-chrome-512x512.png","width":512,"height":512,"caption":"MOAI"},"image":"https://www.moai.ec/og-image.jpg","email":"hola@moai.ec","telephone":"+593986875121","address":{"@type":"PostalAddress","addressLocality":"Guayaquil","addressCountry":"EC"},"areaServed":{"@type":"Country","name":"Ecuador"},"knowsAbout":["Consultoría empresarial","Coaching cognitivo-conductual","Software","Inteligencia artificial","Arquitectura","Diseño","Construcción","Obra civil","Ingeniería hidráulica"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer service","email":"hola@moai.ec","telephone":"+593986875121","areaServed":"EC","availableLanguage":["es"]},{"@type":"ContactPoint","contactType":"coaching","email":"coaching@moai.ec","areaServed":"EC","availableLanguage":["es"]}],"founder":{"@id":"https://www.moai.ec/equipo/#guillermo-suco"},"employee":[{"@id":"https://www.moai.ec/equipo/#guillermo-suco"},{"@id":"https://www.moai.ec/equipo/#jose-suco-calle"}],"subOrganization":{"@id":"https://www.moai.ec/construccion/#negocio"},"owns":[{"@id":"https://www.moai.ec/tecnologia/#kairon"},{"@id":"https://www.moai.ec/tecnologia/#ahu"}]},{"@type":"Person","@id":"https://www.moai.ec/equipo/#guillermo-suco","name":"Guillermo Suco","jobTitle":"Presidente y representante legal","worksFor":{"@id":"https://www.moai.ec/#organization"},"image":"https://www.moai.ec/images/guillermo-suco.jpg","url":"https://www.moai.ec/equipo/#presidente","sameAs":["https://www.linkedin.com/in/guillermosuco/"]},{"@type":"Person","@id":"https://www.moai.ec/equipo/#jose-suco-calle","name":"José Suco Calle","honorificPrefix":"Ing.","jobTitle":"Director de MOAI Construcción","worksFor":{"@id":"https://www.moai.ec/#organization"},"image":"https://www.moai.ec/images/jose-suco-calle.jpg","url":"https://www.moai.ec/equipo/#director"},{"@type":"WebSite","@id":"https://www.moai.ec/#website","url":"https://www.moai.ec/","name":"MOAI","alternateName":"moai.ec","description":"Consultoría, tecnología, diseño y construcción pensados desde las personas.","inLanguage":"es","publisher":{"@id":"https://www.moai.ec/#organization"}},{"@type":"WebPage","@id":"https://www.moai.ec/#webpage","url":"https://www.moai.ec/","name":"MOAI · Consultoría, tecnología, diseño y construcción en Guayaquil","description":"MOAI en Guayaquil, Ecuador: consultoría empresarial y coaching, software e inteligencia artificial, arquitectura y construcción. Ideas con peso.","inLanguage":"es","isPartOf":{"@id":"https://www.moai.ec/#website"},"about":{"@id":"https://www.moai.ec/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.moai.ec/og-image.jpg","width":1200,"height":630},"hasPart":[{"@type":"WebPage","@id":"https://www.moai.ec/tecnologia/#webpage","url":"https://www.moai.ec/tecnologia/","name":"Tecnología"},{"@type":"WebPage","@id":"https://www.moai.ec/construccion/#webpage","url":"https://www.moai.ec/construccion/","name":"Construcción"},{"@type":"WebPage","@id":"https://www.moai.ec/equipo/#webpage","url":"https://www.moai.ec/equipo/","name":"Equipo"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué es MOAI?","acceptedAnswer":{"@type":"Answer","text":"MOAI es la marca comercial de SUCOSTRUCT S.A.S. B.I.C., una sociedad con sede en Guayaquil. Desarrolla soluciones en cuatro frentes: consultoría, tecnología, diseño y construcción."}},{"@type":"Question","name":"¿El coaching de MOAI es terapia?","acceptedAnswer":{"@type":"Answer","text":"No. Es un acompañamiento profesional no clínico, basado en principios cognitivo-conductuales, dentro de MOAI Consultoría. No ofrece diagnóstico ni tratamiento."}},{"@type":"Question","name":"¿Cómo puedo consultar sobre un proyecto?","acceptedAnswer":{"@type":"Answer","text":"Usa el formulario de contacto en moai.ec/contacto: eliges el tema y se abre WhatsApp con tu mensaje listo. También puedes escribirnos directo al +593 98 687 5121, o por correo a hola@moai.ec (coaching@moai.ec para coaching)."}},{"@type":"Question","name":"¿MOAI y SUCOSTRUCT son la misma empresa?","acceptedAnswer":{"@type":"Answer","text":"Sí. SUCOSTRUCT S.A.S. B.I.C. es la sociedad y MOAI es su marca comercial. Los cuatro frentes forman parte de la misma empresa."}},{"@type":"Question","name":"¿Qué productos tecnológicos desarrolla MOAI?","acceptedAnswer":{"@type":"Answer","text":"KAIRON, un prototipo en desarrollo y pruebas, y Ahú, un proyecto experimental. Ninguno de los dos es un servicio clínico."}},{"@type":"Question","name":"¿Dónde se encuentra MOAI?","acceptedAnswer":{"@type":"Answer","text":"En Guayaquil, Ecuador."}}],"@id":"https://www.moai.ec/#faq","inLanguage":"es","isPartOf":{"@id":"https://www.moai.ec/#webpage"}}]}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOAI · Ideas con peso · Ingeniería, construcción y tecnología en Guayaquil</title>
+<meta name="description" content="MOAI: ingeniería y construcción con criterio senior en campo, y tecnología con base cognitivo-conductual. Guayaquil, Ecuador.">
+<link rel="canonical" href="https://www.moai.ec/">
+<link rel="alternate" hreflang="es" href="https://www.moai.ec/">
+<link rel="alternate" hreflang="x-default" href="https://www.moai.ec/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="MOAI · SUCOSTRUCT S.A.S. B.I.C.">
+<meta name="geo.region" content="EC-G"><meta name="geo.placename" content="Guayaquil">
+<meta property="og:site_name" content="MOAI"><meta property="og:type" content="website"><meta property="og:locale" content="es_EC">
+<meta property="og:url" content="https://www.moai.ec/">
+<meta property="og:title" content="MOAI · Ideas con peso · Ingeniería, construcción y tecnología en Guayaquil">
+<meta property="og:description" content="MOAI: ingeniería y construcción con criterio senior en campo, y tecnología con base cognitivo-conductual. Guayaquil, Ecuador.">
+<meta property="og:image" content="https://www.moai.ec/og-image.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MOAI · Ideas con peso.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MOAI · Ideas con peso · Ingeniería, construcción y tecnología en Guayaquil">
+<meta name="twitter:description" content="MOAI: ingeniería y construcción con criterio senior en campo, y tecnología con base cognitivo-conductual. Guayaquil, Ecuador.">
+<meta name="twitter:image" content="https://www.moai.ec/og-image.jpg"><meta name="twitter:image:alt" content="MOAI · Ideas con peso.">
+<meta name="theme-color" content="#1c1714">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>.pre{position:fixed;inset:0;z-index:200;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .7s ease,visibility .7s}
+.pre img{width:min(220px,52vw);height:auto;opacity:0;transform:translateY(10px);animation:preIn .8s .1s cubic-bezier(.2,.7,.2,1) forwards}
+.pre i{display:block;width:1px;height:0;background:#1c1714;animation:preLine 1s .5s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes preIn{to{opacity:1;transform:none}}@keyframes preLine{to{height:56px}}
+.pre-skip .pre{display:none}.pre-on body{overflow:hidden}.pre-done .pre{opacity:0;visibility:hidden;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.pre img{animation:none;opacity:1;transform:none}.pre i{animation:none;height:56px}}</style><noscript><style>.pre{display:none!important}</style></noscript>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.moai.ec/#organization","name":"MOAI","alternateName":"MOAI Ecuador","legalName":"SUCOSTRUCT S.A.S. B.I.C.","url":"https://www.moai.ec/","slogan":"Ideas con peso.","description":"MOAI es la marca comercial de SUCOSTRUCT S.A.S. B.I.C., una sociedad con sede en Guayaquil, Ecuador. Desarrolla soluciones en cuatro frentes: construcción, tecnología, consultoría y diseño.","logo":{"@type":"ImageObject","@id":"https://www.moai.ec/#logo","url":"https://www.moai.ec/android-chrome-512x512.png","width":512,"height":512,"caption":"MOAI"},"image":"https://www.moai.ec/og-image.jpg","email":"hola@moai.ec","telephone":"+593986875121","address":{"@type":"PostalAddress","addressLocality":"Guayaquil","addressCountry":"EC"},"areaServed":{"@type":"Country","name":"Ecuador"},"knowsAbout":["Consultoría empresarial","Coaching cognitivo-conductual","Software","Inteligencia artificial","Arquitectura","Diseño","Construcción","Obra civil","Ingeniería hidráulica"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer service","email":"hola@moai.ec","telephone":"+593986875121","areaServed":"EC","availableLanguage":["es"]},{"@type":"ContactPoint","contactType":"coaching","email":"coaching@moai.ec","areaServed":"EC","availableLanguage":["es"]}],"founder":{"@id":"https://www.moai.ec/equipo/#guillermo-suco"},"employee":[{"@id":"https://www.moai.ec/equipo/#guillermo-suco"},{"@id":"https://www.moai.ec/equipo/#jose-suco-calle"}],"subOrganization":{"@id":"https://www.moai.ec/construccion/#negocio"},"owns":[{"@id":"https://www.moai.ec/tecnologia/#kairon"},{"@id":"https://www.moai.ec/tecnologia/#ahu"}],"taxID":"0993408675001"},{"@type":"Person","@id":"https://www.moai.ec/equipo/#guillermo-suco","name":"Guillermo Suco","jobTitle":"Presidente y representante legal","worksFor":{"@id":"https://www.moai.ec/#organization"},"image":"https://www.moai.ec/images/guillermo-suco.jpg","url":"https://www.moai.ec/equipo/#presidente","sameAs":["https://www.linkedin.com/in/guillermosuco/"]},{"@type":"Person","@id":"https://www.moai.ec/equipo/#jose-suco-calle","name":"José Suco Calle","honorificPrefix":"Ing.","jobTitle":"Director Técnico de MOAI Construcción","worksFor":{"@id":"https://www.moai.ec/#organization"},"image":"https://www.moai.ec/images/jose-suco-calle.jpg","url":"https://www.moai.ec/equipo/#director"},{"@type":"WebSite","@id":"https://www.moai.ec/#website","url":"https://www.moai.ec/","name":"MOAI","alternateName":"moai.ec","description":"Consultoría, tecnología, diseño y construcción pensados desde las personas.","inLanguage":"es","publisher":{"@id":"https://www.moai.ec/#organization"}},{"@type":"WebPage","@id":"https://www.moai.ec/#webpage","url":"https://www.moai.ec/","name":"MOAI · Ideas con peso · Ingeniería, construcción y tecnología en Guayaquil","description":"MOAI: ingeniería y construcción con criterio senior en campo, y tecnología con base cognitivo-conductual. Guayaquil, Ecuador.","inLanguage":"es","isPartOf":{"@id":"https://www.moai.ec/#website"},"about":{"@id":"https://www.moai.ec/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.moai.ec/og-image.jpg","width":1200,"height":630},"hasPart":[{"@type":"WebPage","@id":"https://www.moai.ec/tecnologia/#webpage","url":"https://www.moai.ec/tecnologia/","name":"Tecnología"},{"@type":"WebPage","@id":"https://www.moai.ec/construccion/#webpage","url":"https://www.moai.ec/construccion/","name":"Construcción"},{"@type":"WebPage","@id":"https://www.moai.ec/equipo/#webpage","url":"https://www.moai.ec/equipo/","name":"Equipo"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué es MOAI?","acceptedAnswer":{"@type":"Answer","text":"MOAI es la marca comercial de SUCOSTRUCT S.A.S. B.I.C., una sociedad con sede en Guayaquil. Desarrolla soluciones en cuatro frentes: construcción, tecnología, consultoría y diseño."}},{"@type":"Question","name":"¿Quién supervisa la obra?","acceptedAnswer":{"@type":"Answer","text":"El Ing. José Suco Calle, Director Técnico, supervisa en persona. Quien evalúa su obra es quien la supervisa."}},{"@type":"Question","name":"¿El coaching de MOAI es terapia?","acceptedAnswer":{"@type":"Answer","text":"No. Es un acompañamiento profesional no clínico, basado en principios cognitivo-conductuales, dentro de MOAI Consultoría. No ofrece diagnóstico ni tratamiento."}},{"@type":"Question","name":"¿Cómo puedo consultar sobre un proyecto?","acceptedAnswer":{"@type":"Answer","text":"Escríbanos por WhatsApp al +593 98 687 5121 o a hola@moai.ec, con una descripción breve de lo que necesita. Para coaching, escriba a coaching@moai.ec."}},{"@type":"Question","name":"¿Qué productos tecnológicos desarrolla MOAI?","acceptedAnswer":{"@type":"Answer","text":"KAIRON, un prototipo en desarrollo y pruebas, y Ahú, una app en alfa abierta. Ninguno de los dos es un servicio clínico."}},{"@type":"Question","name":"¿MOAI y SUCOSTRUCT son la misma empresa?","acceptedAnswer":{"@type":"Answer","text":"Sí. SUCOSTRUCT S.A.S. B.I.C. es la sociedad y MOAI es su marca comercial. Los frentes forman parte de la misma empresa."}},{"@type":"Question","name":"¿Dónde se encuentra MOAI?","acceptedAnswer":{"@type":"Answer","text":"En Guayaquil, Ecuador. Las obras cubren Guayaquil, Samborondón, Daule y Durán."}}],"@id":"https://www.moai.ec/#faq","inLanguage":"es","isPartOf":{"@id":"https://www.moai.ec/#webpage"}}]}</script>
 </head>
 <body>
-<a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-<header class="site-header">
-  <div class="site-header__bar">
-    <a class="site-header__logo" href="/" aria-label="MOAI, ir al inicio">
-      <svg viewBox="0 0 614 240" width="120" height="47" role="img" aria-label="MOAI"><rect x="10" y="0" width="110" height="34" fill="#b84a30"/><path d="M0 44L130 44L130 70L152 70L152 102L110 102L110 116L166 116L166 168L130 168L130 182L148 182L148 212L130 212L130 240L0 240L0 202L100 202L100 196L0 196L0 146L100 146L100 140L0 140Z" fill="#f4f0e8"/><path transform="translate(214 92)" d="M0 0H120V100H94V26H73V62H47V26H26V100H0Z M138 0H238V100H138Z M164 26V74H212V26Z M256 0H356V100H330V74H282V100H256Z M282 26V52H330V26Z M374 0H400V100H374Z" fill="#f4f0e8" fill-rule="evenodd"/></svg>
-    </a>
-    <nav class="nav-desktop" aria-label="Principal">
-      <a class="nav-desktop__link" href="/" aria-current="page">Inicio</a>
-      <a class="nav-desktop__link" href="/#coaching">Coaching</a>
-      <a class="nav-desktop__link" href="/construccion/">Construcción</a>
-      <a class="nav-desktop__link" href="/tecnologia/">Tecnología</a>
-      <a class="nav-desktop__link" href="/equipo/">Equipo</a>
-      <a class="nav-desktop__cta" href="/contacto/">Conversemos</a>
-    </nav>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú" data-menu-toggle>MENÚ</button>
-  </div>
-  <nav class="nav-mobile" id="menu-movil" aria-label="Principal móvil" hidden>
-    <a class="nav-mobile__link" href="/" aria-current="page">Inicio</a>
-    <a class="nav-mobile__link" href="/#coaching">Coaching</a>
-    <a class="nav-mobile__link" href="/construccion/">Construcción</a>
-    <a class="nav-mobile__link" href="/tecnologia/">Tecnología</a>
-    <a class="nav-mobile__link" href="/equipo/">Equipo</a>
-    <a class="nav-mobile__cta" href="/contacto/">Conversemos</a>
-  </nav>
-</header>
-
+<div class="pre" aria-hidden="true"><img src="/logos/moai-logotipo-basalto.svg" alt="" width="220" height="55"><i></i></div>
+<script>(function(){var d=document.documentElement,s;try{s=sessionStorage.getItem('moai-pre')}catch(e){}if(s){d.classList.add('pre-skip');return}d.classList.add('pre-on');var t0=Date.now(),done=0;function go(){if(done)return;done=1;setTimeout(function(){d.classList.remove('pre-on');d.classList.add('pre-done');try{sessionStorage.setItem('moai-pre','1')}catch(e){}},Math.max(0,1300-(Date.now()-t0)))}if(document.readyState==='complete')go();else window.addEventListener('load',go);setTimeout(go,4000)})();</script>
+<a class="skip" href="#contenido">Saltar al contenido</a><header class="nav"><div class="wrap">
+<a class="brand" href="/" aria-label="MOAI, ir al inicio"><img src="/logos/moai-logotipo-hueso.svg" alt="MOAI" width="112" height="28"></a>
+<nav aria-label="Principal"><a href="/construccion/">Construcción</a><a href="/tecnologia/">Tecnología</a><a href="/equipo/">Equipo</a><a href="/contacto/">Contacto</a><a class="btn hd" href="/contacto/?tema=construccion">Solicitar evaluación técnica</a></nav>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Abrir menú">MENÚ</button>
+</div>
+<div class="mnav" id="mnav"><a href="/construccion/">Construcción</a><a href="/tecnologia/">Tecnología</a><a href="/equipo/">Equipo</a><a href="/contacto/">Contacto</a><a class="btn" href="/contacto/?tema=construccion">Solicitar evaluación técnica</a></div></header>
+<div class="rail" aria-hidden="true"><i></i><b></b><s></s><span></span></div>
 <main id="contenido">
+<section class="hero" data-sec="Inicio"><div class="wrap">
+<div class="copy">
+<span class="mono eyebrow">Guayaquil · Ecuador</span>
+<h1>Ideas<br>con peso.</h1>
+<p class="lead">Ingeniería y construcción con criterio senior en campo. Tecnología y coaching con base cognitivo-conductual.</p>
+</div>
+<div class="side"><img class="sym" src="/logos/moai-simbolo-hueso.svg" alt="" width="166" height="240"></div>
+<div class="doors" style="grid-column:1/-1">
+<div class="door main"><span class="mono" style="color:var(--t2d)">01 · MOAI Construcción</span><h2 class="h3">Evaluamos, construimos y fiscalizamos su obra.</h2><p>Obra civil e industrial en el Guayas, dirigida por el mismo ingeniero que la evalúa.</p><div class="go"><a class="btn" href="/contacto/?tema=construccion">Solicitar evaluación técnica <span class="ar" aria-hidden="true">→</span></a><a class="link" href="/construccion/">Ver cómo trabajamos</a></div></div>
+<a class="door" href="/tecnologia/"><span class="mono" style="color:var(--t2d)">02 · Tecnología y coaching</span><h2 class="h3">De la reflexión a la acción.</h2><p>KAIRON y Ahú: herramientas cognitivo-conductuales. El alfa de Ahú está abierta.</p><span class="go">Ver tecnología <span aria-hidden="true">→</span></span></a>
+</div>
+</div></section>
 
-<!-- 01 Hero -->
-<section class="hero" id="inicio">
-  <div class="container grid hero__grid">
-    <div class="hero__left">
-      <div class="hero__intro">
-        <span class="label">SUCOSTRUCT S.A.S. B.I.C. · Guayaquil · Ecuador</span>
-        <p class="hero__lede">Consultoría, tecnología, diseño y construcción, pensados desde las personas que los viven.</p>
-      </div>
-      <h1 class="hero__title">Ideas<br>con<br>peso<span class="accent">.</span></h1>
-    </div>
+<section class="proof" aria-label="Respaldo"><div class="wrap">
+<div class="pcell"><span class="k"><span data-count="24" data-pre="+">+24</span></span><p>años de dirección técnica senior en campo.</p></div>
+<div class="pcell"><span class="k sm">CELEC EP · Municipio de Guayaquil · Prefectura del Guayas · GAD de Samborondón</span><p>Entidades de la trayectoria previa del Director Técnico.</p></div>
+<div class="pcell"><span class="k sm">Lean Six Sigma</span><p>Control de desperdicios en materiales, tiempos y costos.</p></div>
+<div class="pcell"><span class="k sm">KAIRON · Ecuador Tech Week 2026</span><p>Con ÉPICO y la M. I. Municipalidad de Guayaquil como aliados estratégicos.</p></div>
+</div></section>
 
-    <div class="hero__right" id="frentes">
-      <div class="tower__head">
-        <span class="label tower__hint">Una forma de pensar.<br>Cuatro frentes · <span class="only-desktop">pasa el cursor</span><span class="only-mobile">toca un bloque</span></span>
-        <div class="tower__symbol" data-parallax>
-          <svg viewBox="0 0 166 240" width="166" height="240" aria-hidden="true"><rect x="10" y="0" width="110" height="34" fill="#b84a30"/><path d="M0 44L130 44L130 70L152 70L152 102L110 102L110 116L166 116L166 168L130 168L130 182L148 182L148 212L130 212L130 240L0 240L0 202L100 202L100 196L0 196L0 146L100 146L100 140L0 140Z" fill="#f4f0e8"/></svg>
-        </div>
-      </div>
+<section class="sec" id="estandar" data-sec="El estándar"><div class="wrap">
+<span class="mono eyebrow">Lo que rara vez se dice en voz alta</span>
+<h2 class="rv" style="margin-top:22px;max-width:980px">Usted ya sabe cómo suelen terminar estos proyectos.</h2>
+<p class="lead rv" style="margin-top:24px;max-width:680px;color:var(--t2)">Con una constructora tradicional, le vende un socio senior y le supervisa un residente junior. Los presupuestos crecen con adendos y los retrasos se vuelven normales.</p>
+<div class="vs rv"><div class="vs-h"><div></div><div class="a">Lo habitual</div><div class="b"><img src="/logos/moai-simbolo-hueso.svg" alt="" width="12" height="16">El estándar MOAI</div></div><div class="vs-r"><div class="q">Quién responde</div><div class="a">Le vende un socio senior. Le supervisa un residente junior.</div><div class="b">Quien evalúa su obra es quien la supervisa. Sin relevos.</div></div><div class="vs-r"><div class="q">Presupuesto</div><div class="a">El presupuesto crece con adendos.</div><div class="b">Alcance, plazos y honorarios por escrito, antes de empezar.</div></div><div class="vs-r"><div class="q">Control</div><div class="a">El desperdicio se descubre al cierre.</div><div class="b">Desviaciones de materiales, tiempos y costos medidas mientras se ejecuta, con metodología Lean Six Sigma.</div></div><div class="vs-r"><div class="q">Avance</div><div class="a">Un avance difícil de verificar.</div><div class="b">Avance verificable y planillas revisadas hasta el cierre técnico.</div></div></div>
+<p class="vs-note rv">No prometemos que nada saldrá mal. Prometemos que alguien con nombre y criterio responde.</p>
+</div></section>
 
-      <div class="front front--consultoria" data-front>
-        <h2 class="front__heading"><button class="front__button" type="button" aria-expanded="false" aria-controls="frente-0">
-          <span class="front__name">Consultoría</span><span class="front__num">01</span>
-        </button></h2>
-        <div class="front__panel" id="frente-0" hidden>
-          <p>Consultoría y desarrollo de soluciones empresariales, con un servicio de coaching cognitivo-conductual no clínico para personas y equipos.</p>
-          <div class="front__tags"><span>→ Consultoría empresarial</span><span>→ Coaching cognitivo-conductual</span></div>
-          <a class="front__link" href="/contacto/?tema=consultoria">Consultar sobre MOAI Consultoría <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
+<section class="sec sand" id="construccion" data-sec="Construcción"><div class="wrap">
+<span class="mono eyebrow">MOAI Construcción · Tres formas de entrar a su proyecto</span>
+<h2 class="rv" style="margin-top:22px;max-width:900px">Proteja su capital, su cronograma y lo que ya pagó.</h2>
+<div class="pillars">
+<a class="pillar" href="/construccion/#evaluamos"><span class="mono n">01</span><h3>Evaluamos</h3><span class="guard">Protege su capital</span><p>Antes de invertir, sepa qué tiene. Diagnóstico técnico con informe firmado y presupuesto referencial, estudios y diseños definitivos, y acompañamiento ante Interagua, Amagua y GADs.</p><span class="go">Ver Evaluamos <span aria-hidden="true">→</span></span></a>
+<a class="pillar" href="/construccion/#construimos"><span class="mono n">02</span><h3>Construimos</h3><span class="guard">Protege su costo final</span><p>Acero y obra civil, con las cuentas claras. Estructuras metálicas, obra civil especializada y contratación por Administración Delegada o avance verificable, auditado bajo principios Lean Six Sigma.</p><span class="go">Ver Construimos <span aria-hidden="true">→</span></span></a>
+<a class="pillar" href="/construccion/#fiscalizamos"><span class="mono n">03</span><h3>Fiscalizamos</h3><span class="guard">Protege lo ya pagado</span><p>Alguien de su lado en la obra. Revisión de planos y presupuestos, control de calidad del hormigón y el acero bajo normativa NEC, y revisión de planillas hasta el cierre técnico.</p><span class="go">Ver Fiscalizamos <span aria-hidden="true">→</span></span></a>
+</div>
+<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:14px"><a class="btn" href="/contacto/?tema=construccion">Solicitar evaluación técnica <span class="ar" aria-hidden="true">→</span></a><a class="link" href="/construccion/">Conocer MOAI Construcción</a></div>
+</div></section>
 
-      <div class="front front--tecnologia" data-front>
-        <h2 class="front__heading"><button class="front__button" type="button" aria-expanded="false" aria-controls="frente-1">
-          <span class="front__name">Tecnología</span><span class="front__num">02</span>
-        </button></h2>
-        <div class="front__panel" id="frente-1" hidden>
-          <p>Software, inteligencia artificial y productos digitales. Aquí nacen KAIRON y Ahú.</p>
-          <div class="front__tags"><span>→ Software</span><span>→ Inteligencia artificial</span><span>→ Productos digitales</span></div>
-          <a class="front__link" href="/contacto/?tema=tecnologia">Consultar sobre MOAI Tecnología <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
+<section class="sec dark" id="frentes" data-sec="Otros frentes"><div class="wrap">
+<span class="mono eyebrow">Otros frentes</span>
+<h2 class="rv" style="margin-top:22px;max-width:900px">Detrás de cada empresa, cada producto y cada obra hay personas que deciden. Empezamos por ellas.</h2>
+<div class="fronts">
+<div class="front" id="tecnologia"><span class="mono" style="color:var(--t2d)">MOAI Tecnología</span><h3>KAIRON y Ahú</h3><p>Software, inteligencia artificial y productos digitales con enfoque cognitivo-conductual no clínico. El alfa de Ahú está abierta.</p><a class="link" href="/tecnologia/">Ver tecnología <span aria-hidden="true">→</span></a></div>
+<div class="front" id="coaching"><span class="mono" style="color:var(--t2d)">MOAI Consultoría</span><h3>Claridad para decidir. Impulso para actuar.</h3><p>Coaching cognitivo-conductual para personas y equipos de trabajo. Acompañamiento no clínico: no es psicoterapia, diagnóstico ni tratamiento.</p><a class="link" href="mailto:coaching@moai.ec?subject=Consulta%20sobre%20coaching">Escribir a coaching@moai.ec <span aria-hidden="true">→</span></a></div>
+<div class="front"><span class="mono" style="color:var(--t2d)">MOAI Diseño</span><h3>Arquitectura y diseño</h3><p>Espacios pensados para quienes los habitan.</p><a class="link" href="/contacto/?tema=diseno">Consultar sobre diseño <span aria-hidden="true">→</span></a></div>
+</div></div></section>
 
-      <div class="front front--diseno" data-front>
-        <h2 class="front__heading"><button class="front__button" type="button" aria-expanded="false" aria-controls="frente-2">
-          <span class="front__name">Diseño</span><span class="front__num">03</span>
-        </button></h2>
-        <div class="front__panel" id="frente-2" hidden>
-          <p>Arquitectura y diseño. Espacios pensados para quienes los habitan.</p>
-          <div class="front__tags"><span>→ Arquitectura</span><span>→ Diseño</span></div>
-          <a class="front__link" href="/contacto/?tema=diseno">Consultar sobre MOAI Diseño <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
+<section class="sec" id="direccion" data-sec="Dirección"><div class="wrap"><div class="duo">
+<div class="intro"><span class="mono eyebrow">Dirección</span><h2 class="rv">Dos personas que dan la cara.</h2><p class="lead dim">Quien conduce la empresa y quien responde por la obra.</p><a class="link" href="/equipo/">Conocer al equipo <span aria-hidden="true">→</span></a></div>
+<figure class="p1 rv"><div class="ph"><img src="/assets/guillermo-suco.jpg" alt="Guillermo Suco, presidente de SUCOSTRUCT S.A.S. B.I.C." width="900" height="1200" loading="lazy" style="object-position:center 20%"></div><figcaption><span class="mono dim">Presidente y representante legal</span><span class="nm">Guillermo Suco</span><p>Dirige la empresa bajo la marca MOAI. Gestión de proyectos y control contractual y operativo.</p></figcaption></figure>
+<figure class="p2 rv"><div class="ph"><img src="/assets/jose-suco-retrato.jpg" alt="Ing. José Suco Calle, Director Técnico de MOAI Construcción" width="900" height="1200" loading="lazy" style="object-position:center 25%"></div><figcaption><span class="mono dim">Director Técnico · MOAI Construcción</span><span class="nm">José Suco Calle</span><p>Ingeniero civil y mecánico. Más de 24 años en obras hidráulicas y de infraestructura.</p></figcaption></figure>
+</div></div></section>
 
-      <div class="front front--construccion is-active" data-front>
-        <h2 class="front__heading"><button class="front__button" type="button" aria-expanded="true" aria-controls="frente-3">
-          <span class="front__name">Construcción</span><span class="front__num">04</span>
-        </button></h2>
-        <div class="front__panel" id="frente-3">
-          <p>Obra civil, estructuras de acero y fiscalización, dirigidas por el Ing. José Suco Calle.</p>
-          <div class="front__tags"><span>→ Evaluamos</span><span>→ Construimos</span><span>→ Fiscalizamos</span></div>
-          <a class="front__link" href="/construccion/#contacto">Solicitar visita técnica <span aria-hidden="true">→</span></a>
-          <a class="front__link" href="/construccion/">Ver MOAI Construcción <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 02 Manifiesto -->
-<section class="manifesto" id="historia">
-  <div class="container grid manifesto__grid">
-    <h2 class="manifesto__lead" data-reveal>Detrás de cada empresa, cada producto y cada obra hay personas que deciden.</h2>
-    <p class="manifesto__serif" data-reveal>Empezamos por ellas.</p>
-    <p class="manifesto__claim">Así nacen las ideas con peso.</p>
-    <div class="manifesto__body">
-      <p>MOAI nace de una pregunta: cómo pasa una persona de entender una situación a actuar sobre ella. Su fundador empezó a responderla con herramientas digitales basadas en principios cognitivo-conductuales. De ahí surgen KAIRON y Ahú.</p>
-      <p>Esa forma de pensar organiza hoy una empresa completa. SUCOSTRUCT S.A.S. B.I.C. adopta MOAI como identidad comercial y estructura su nueva etapa en cuatro frentes de trabajo.</p>
-    </div>
-  </div>
-</section>
-
-<!-- 03 Coaching -->
-<section class="coaching section--paper" id="coaching">
-  <div class="container grid coaching__grid">
-    <div class="coaching__left">
-      <span class="label label--stone">MOAI Consultoría · Coaching cognitivo-conductual</span>
-      <h2 class="coaching__title" data-reveal>
-        <span class="coaching__title-a">Claridad para decidir.</span>
-        <span class="coaching__title-b">Impulso para actuar.</span>
-      </h2>
-    </div>
-    <div class="coaching__right">
-      <p class="coaching__lede">Conversaciones estructuradas para examinar cómo interpretas una situación, ordenar tus decisiones y avanzar hacia acciones concretas. Para personas y equipos de trabajo.</p>
-      <p class="coaching__note">Acompañamiento profesional no clínico. No es psicoterapia, diagnóstico ni tratamiento.</p>
-      <a class="btn-solid" href="/contacto/?tema=coaching">Conversemos sobre coaching <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- 04 Tecnología -->
-<section class="tech" id="tecnologia">
-  <div class="tech__inner">
-    <div class="grid tech__head">
-      <h2 class="tech__title" data-reveal>Herramientas que convierten la reflexión en acción.</h2>
-      <div class="tech__aside">
-        <span class="label label--stone">MOAI Tecnología · Proyectos en desarrollo</span>
-        <p>KAIRON se presentó en el Centro de Emprendimiento ÉPICO, en Guayaquil, con ÉPICO y la M. I. Municipalidad de Guayaquil como aliados estratégicos.</p>
-        <a class="link-underline link-underline--ink" href="/tecnologia/">Ver toda la tecnología <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-
-    <div class="strip" role="region" aria-label="KAIRON, Ahú y el lanzamiento del MVP" tabindex="0" data-strip>
-      <article class="card-kairon">
-        <span class="card-kairon__meta">getkairon.app · <span class="card-kairon__dot">●</span> Prototipo en pruebas</span>
-        <h3 class="card-kairon__logo" aria-label="KAIRON"><span aria-hidden="true">kair</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M78 56 A32 32 0 1 1 64 25" fill="none" stroke="#FFF4E8" stroke-width="15" stroke-linecap="round"/><line x1="56" y1="44" x2="94" y2="4" stroke="#FF6B8B" stroke-width="15" stroke-linecap="round"/></svg><span aria-hidden="true">n</span></h3>
-        <div class="card-kairon__body">
-          <p>Inteligencia artificial con enfoque cognitivo-conductual no clínico, para transformar situaciones persistentes en decisiones y acciones.</p>
-          <div class="card-kairon__steps"><span>Identificar</span><span>Reencuadrar</span><span>Optimizar</span></div>
-          <div class="card-kairon__foot">
-            <span class="card-kairon__disclaimer">No es psicoterapia, diagnóstico ni tratamiento clínico.</span>
-            <a class="btn-pill" href="https://getkairon.app" target="_blank" rel="noopener">getkairon.app <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <figure class="shot shot--wide">
-        <div class="shot__frame shot__frame--tall">
-          <img src="/src/assets/images/kairon-presentacion-1600.webp" srcset="/src/assets/images/kairon-presentacion-900.webp 900w, /src/assets/images/kairon-presentacion-1600.webp 1600w" sizes="(min-width: 900px) 818px, 150vw" alt="Guillermo Suco presenta KAIRON durante su lanzamiento" width="1600" height="899" loading="lazy" decoding="async" draggable="false" style="object-position:center 75%">
-        </div>
-        <figcaption class="label label--stone">Presentación · Ecuador Tech Week 2026</figcaption>
-      </figure>
-
-      <figure class="shot shot--drop">
-        <div class="shot__frame">
-          <img src="/src/assets/images/kairon-prueba-mvp-1600.webp" srcset="/src/assets/images/kairon-prueba-mvp-800.webp 800w, /src/assets/images/kairon-prueba-mvp-1600.webp 1600w" sizes="(min-width: 900px) 534px, 100vw" alt="Un asistente prueba el MVP de KAIRON en su teléfono" width="1600" height="899" loading="lazy" decoding="async" draggable="false" style="object-position:40% center">
-        </div>
-        <figcaption class="label label--stone">Prueba del MVP</figcaption>
-      </figure>
-
-      <figure class="shot">
-        <div class="shot__frame">
-          <img src="/src/assets/images/kairon-escaner-1600.webp" srcset="/src/assets/images/kairon-escaner-800.webp 800w, /src/assets/images/kairon-escaner-1600.webp 1600w" sizes="(min-width: 900px) 534px, 100vw" alt="Presentación del escáner de fricción de ejecución de KAIRON" width="1600" height="899" loading="lazy" decoding="async" draggable="false" style="object-position:38% center">
-        </div>
-        <figcaption class="label label--stone">Escáner de fricción de ejecución</figcaption>
-      </figure>
-
-      <article class="card-ahu">
-        <div class="card-ahu__meta label"><span>● Alfa abierta</span><span>getahu.app</span></div>
-        <img class="card-ahu__iso" src="/src/assets/logos/ahu-isotipo-papel.svg" alt="" width="60" height="68" aria-hidden="true">
-        <div class="card-ahu__body">
-          <h3 class="card-ahu__name"><img src="/src/assets/logos/ahu-logotipo-papel.svg" alt="Ahú" width="1619" height="794"></h3>
-          <p>Principios cognitivo-conductuales y movimiento físico. Su creador lo desarrolla y prueba en sí mismo en un programa previsto hasta julio de 2027.</p>
-          <p class="card-ahu__note">Proyecto personal sin validación clínica.</p>
-          <a class="card-ahu__link" href="/tecnologia/#ahu">Unirme al alfa <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-    </div>
-
-    <div class="strip-controls label label--stone">
-      <span>Desliza · arrastra →</span>
-      <div class="strip-controls__buttons">
-        <button class="btn-square" type="button" aria-label="Anterior" data-strip-prev>←</button>
-        <button class="btn-square" type="button" aria-label="Siguiente" data-strip-next>→</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 05 Dirección -->
-<section class="leaders" id="direccion">
-  <div class="container leaders__grid">
-    <div class="leaders__intro">
-      <span class="label">Dirección</span>
-      <h2 class="leaders__title" data-reveal>Las personas que responden por MOAI.</h2>
-      <a class="link-underline" href="/equipo/">Conocer al equipo <span aria-hidden="true">→</span></a>
-    </div>
-    <figure class="leader">
-      <div class="leader__frame" style="background:#2a2e35">
-        <img src="/src/assets/images/guillermo-suco-900.webp" srcset="/src/assets/images/guillermo-suco-600.webp 600w, /src/assets/images/guillermo-suco-900.webp 900w" sizes="(min-width: 1100px) 30vw, (min-width: 720px) 45vw, 100vw" alt="Guillermo Suco, presidente de SUCOSTRUCT S.A.S. B.I.C." width="900" height="1200" loading="lazy" decoding="async" style="object-position:center 20%">
-      </div>
-      <figcaption class="leader__caption"><span class="label">Presidente y representante legal</span><span class="leader__name">Guillermo Suco</span><span class="leader__bio">Dirige la empresa bajo la marca MOAI, con foco en gestión de proyectos y control contractual.</span></figcaption>
-    </figure>
-    <figure class="leader">
-      <div class="leader__frame" style="background:#24303f">
-        <img src="/src/assets/images/jose-suco-calle-900.webp" srcset="/src/assets/images/jose-suco-calle-600.webp 600w, /src/assets/images/jose-suco-calle-900.webp 900w" sizes="(min-width: 1100px) 30vw, (min-width: 720px) 45vw, 100vw" alt="Ing. José Suco Calle, director de MOAI Construcción" width="900" height="1200" loading="lazy" decoding="async" style="object-position:center 25%">
-      </div>
-      <figcaption class="leader__caption"><span class="label">Director · MOAI Construcción</span><span class="leader__name">José Suco Calle</span><span class="leader__bio">Ingeniero civil y mecánico, con más de 24 años en obras hidráulicas y de infraestructura. Especialista en presas y centrales hidroeléctricas.</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- 06 Preguntas -->
-<section class="faq section--paper" aria-labelledby="faq-titulo">
-  <div class="container grid faq__grid">
-    <h2 class="faq__title" id="faq-titulo">Preguntas frecuentes.</h2>
-    <div class="faq__list" data-faq>
-      <div class="faq__item">
-        <h3><button class="faq__button" type="button" id="faq-b0" aria-expanded="true" aria-controls="faq-p0"><span>¿Qué es MOAI?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__panel" id="faq-p0" role="region" aria-labelledby="faq-b0">MOAI es la marca comercial de SUCOSTRUCT S.A.S. B.I.C., una sociedad con sede en Guayaquil. Desarrolla soluciones en cuatro frentes: consultoría, tecnología, diseño y construcción.</div>
-      </div>
-      <div class="faq__item">
-        <h3><button class="faq__button" type="button" id="faq-b1" aria-expanded="true" aria-controls="faq-p1"><span>¿El coaching de MOAI es terapia?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__panel" id="faq-p1" role="region" aria-labelledby="faq-b1">No. Es un acompañamiento profesional no clínico, basado en principios cognitivo-conductuales, dentro de MOAI Consultoría. No ofrece diagnóstico ni tratamiento.</div>
-      </div>
-      <div class="faq__item">
-        <h3><button class="faq__button" type="button" id="faq-b2" aria-expanded="true" aria-controls="faq-p2"><span>¿Cómo puedo consultar sobre un proyecto?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__panel" id="faq-p2" role="region" aria-labelledby="faq-b2">Usa el <a class="faq__link" href="/contacto/">formulario de contacto</a>: eliges el tema y se abre WhatsApp con tu mensaje listo. También puedes escribirnos directo al +593 98 687 5121, o por correo a hola@moai.ec (coaching@moai.ec para coaching).</div>
-      </div>
-      <div class="faq__item">
-        <h3><button class="faq__button" type="button" id="faq-b3" aria-expanded="true" aria-controls="faq-p3"><span>¿MOAI y SUCOSTRUCT son la misma empresa?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__panel" id="faq-p3" role="region" aria-labelledby="faq-b3">Sí. SUCOSTRUCT S.A.S. B.I.C. es la sociedad y MOAI es su marca comercial. Los cuatro frentes forman parte de la misma empresa.</div>
-      </div>
-      <div class="faq__item">
-        <h3><button class="faq__button" type="button" id="faq-b4" aria-expanded="true" aria-controls="faq-p4"><span>¿Qué productos tecnológicos desarrolla MOAI?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__panel" id="faq-p4" role="region" aria-labelledby="faq-b4">KAIRON, un prototipo en desarrollo y pruebas, y Ahú, un proyecto experimental. Ninguno de los dos es un servicio clínico.</div>
-      </div>
-      <div class="faq__item">
-        <h3><button class="faq__button" type="button" id="faq-b5" aria-expanded="true" aria-controls="faq-p5"><span>¿Dónde se encuentra MOAI?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__panel" id="faq-p5" role="region" aria-labelledby="faq-b5">En Guayaquil, Ecuador.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 07 Contacto -->
-<section class="contact" id="contacto">
-  <div class="container grid contact__grid">
-    <div class="contact__left">
-      <h2 class="contact__title" data-reveal>Tu próximo paso empieza con una conversación.</h2>
-      <p class="contact__lede">Una decisión empresarial, un producto digital, un espacio o una obra. Cuéntanos qué quieres lograr.</p>
-    </div>
-    <div class="contact__right">
-      <div class="contact__magnet" data-magnet>
-        <a class="btn-round" href="/contacto/">Cuéntanos<br>tu proyecto →</a>
-      </div>
-    </div>
-    <div class="channels">
-      <div class="channels__item"><span class="label">Proyectos</span><a href="mailto:hola@moai.ec">hola@moai.ec</a></div>
-      <div class="channels__item"><span class="label">Coaching</span><a href="mailto:coaching@moai.ec">coaching@moai.ec</a></div>
-      <div class="channels__item"><span class="label">WhatsApp</span><a href="https://wa.me/593986875121" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al +593 98 687 5121">+593 98 687 5121</a></div>
-    </div>
-  </div>
-</section>
-</main>
-
-<!-- 08 Footer -->
-<footer class="site-footer">
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="moai-logotipo" viewBox="0 0 400 100"><path d="M0 0H120V100H94V26H73V62H47V26H26V100H0Z M138 0H238V100H138Z M164 26V74H212V26Z M256 0H356V100H330V74H282V100H256Z M282 26V52H330V26Z M374 0H400V100H374Z" fill="#f4f0e8" fill-rule="evenodd"/></symbol></svg>
-  <div class="container site-footer__inner">
-    <div class="site-footer__cols">
-      <div class="site-footer__col"><span class="label">Frentes</span><span class="unit"><svg viewBox="0 0 400 100" width="56" height="14" aria-hidden="true"><use href="#moai-logotipo"/></svg><span class="sr-only">MOAI </span><span>Consultoría</span></span><a class="unit" href="/tecnologia/"><svg viewBox="0 0 400 100" width="56" height="14" aria-hidden="true"><use href="#moai-logotipo"/></svg><span class="sr-only">MOAI </span><span>Tecnología</span></a><span class="unit"><svg viewBox="0 0 400 100" width="56" height="14" aria-hidden="true"><use href="#moai-logotipo"/></svg><span class="sr-only">MOAI </span><span>Diseño</span></span><a class="unit" href="/construccion/"><svg viewBox="0 0 400 100" width="56" height="14" aria-hidden="true"><use href="#moai-logotipo"/></svg><span class="sr-only">MOAI </span><span>Construcción</span></a></div>
-      <div class="site-footer__col"><span class="label">Contacto</span><a href="mailto:hola@moai.ec">hola@moai.ec</a><a href="https://wa.me/593986875121" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al +593 98 687 5121">+593 98 687 5121</a></div>
-      <div class="site-footer__col"><span class="label">Ubicación</span><span>Guayaquil, Ecuador</span><span>moai.ec</span></div>
-      <div class="site-footer__col site-footer__legal"><span>MOAI es una marca comercial de SUCOSTRUCT S.A.S. B.I.C.</span><span class="site-footer__copy">© 2026 SUCOSTRUCT S.A.S. B.I.C.</span></div>
-    </div>
-    <svg class="site-footer__wordmark" viewBox="0 0 400 100" role="img" aria-label="MOAI"><use href="#moai-logotipo"/></svg>
-  </div>
-</footer>
-
-<script type="module" src="/src/scripts/main.js"></script>
-</body>
-</html>
+<section class="sec sand" id="preguntas" data-sec="Preguntas"><div class="wrap">
+<span class="mono eyebrow">Preguntas frecuentes</span><h2 class="rv" style="margin-top:22px">Lo que suelen preguntarnos.</h2>
+<div class="faq"><details><summary>¿Qué es MOAI?</summary><p>MOAI es la marca comercial de SUCOSTRUCT S.A.S. B.I.C., una sociedad con sede en Guayaquil. Desarrolla soluciones en cuatro frentes: construcción, tecnología, consultoría y diseño.</p></details><details><summary>¿Quién supervisa la obra?</summary><p>El Ing. José Suco Calle, Director Técnico, supervisa en persona. Quien evalúa su obra es quien la supervisa.</p></details><details><summary>¿El coaching de MOAI es terapia?</summary><p>No. Es un acompañamiento profesional no clínico, basado en principios cognitivo-conductuales, dentro de MOAI Consultoría. No ofrece diagnóstico ni tratamiento.</p></details><details><summary>¿Cómo puedo consultar sobre un proyecto?</summary><p>Escríbanos por WhatsApp al +593 98 687 5121 o a hola@moai.ec, con una descripción breve de lo que necesita. Para coaching, escriba a coaching@moai.ec.</p></details><details><summary>¿Qué productos tecnológicos desarrolla MOAI?</summary><p>KAIRON, un prototipo en desarrollo y pruebas, y Ahú, una app en alfa abierta. Ninguno de los dos es un servicio clínico.</p></details><details><summary>¿MOAI y SUCOSTRUCT son la misma empresa?</summary><p>Sí. SUCOSTRUCT S.A.S. B.I.C. es la sociedad y MOAI es su marca comercial. Los frentes forman parte de la misma empresa.</p></details><details><summary>¿Dónde se encuentra MOAI?</summary><p>En Guayaquil, Ecuador. Las obras cubren Guayaquil, Samborondón, Daule y Durán.</p></details></div></div></section>
+<section class="final sec" id="contacto" data-sec="Contacto"><div class="wrap"><div class="l"><span class="mono eyebrow">Siguiente paso</span><h2 class="rv">Hablemos de su proyecto.</h2><p class="lead" style="color:#d9d2c7;max-width:560px">Una evaluación técnica, una consulta directa con la dirección o una prueba de nuestras herramientas. Empiece por donde prefiera.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn" href="/contacto/?tema=construccion">Solicitar evaluación técnica <span class="ar" aria-hidden="true">→</span></a><a class="btn ghost" href="https://wa.me/593986875121?text=Hola%2C%20quisiera%20conversar%20con%20MOAI.">Escribir por WhatsApp</a></div></div><div class="r"><a class="wa" href="https://wa.me/593986875121"><span class="mono" style="color:var(--t2d)">WhatsApp directo</span><b>+593 98 687 5121</b></a>
+<a class="wa" href="mailto:hola@moai.ec"><span class="mono" style="color:var(--t2d)">Proyectos</span><b style="font-size:22px">hola@moai.ec</b></a></div></div></section>
+</main><footer class="foot"><div class="wrap">
+<div class="cols">
+<div><span class="h">Frentes</span><a href="/construccion/">MOAI Construcción</a><a href="/tecnologia/">MOAI Tecnología</a><a href="/#coaching">MOAI Consultoría y coaching</a><a href="/contacto/?tema=diseno">MOAI Diseño</a></div>
+<div><span class="h">Contacto</span><a href="https://wa.me/593986875121">WhatsApp +593 98 687 5121</a><a href="mailto:hola@moai.ec">hola@moai.ec</a><a href="mailto:coaching@moai.ec">coaching@moai.ec</a><a href="/equipo/">Equipo</a></div>
+<div><span class="h">Ubicación</span><span>Urb. San Sebastián, La Aurora, Daule</span><span>Cobertura: Guayaquil, Samborondón, Daule y Durán</span></div>
+<div><span class="h">Legal</span><span>MOAI es una marca comercial de SUCOSTRUCT S.A.S. B.I.C.</span><span>RUC 0993408675001</span></div>
+</div>
+<div class="legal"><span>Ideas con peso. Una forma de pensar.</span><span class="mono">© 2026 SUCOSTRUCT S.A.S. B.I.C.</span></div>
+<img class="big" src="/logos/moai-logotipo-hueso.svg" alt="MOAI" width="400" height="100">
+</div></footer>
+<a class="wafab" href="https://wa.me/593986875121">WhatsApp</a>
+<script type="module" src="/assets/site.js"></script>
+</body></html>

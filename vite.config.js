@@ -1,7 +1,8 @@
 import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
 
-// Static multi-page build (home, /construccion, /tecnologia, /equipo, /contacto). Output goes to dist/ with content-hashed assets
+// Static multi-page build (home, /construccion, /tecnologia, /equipo, /contacto). Pages reference /assets/site.css, /assets/site.js, /assets/*.jpg and /logos/*.svg;
+// Vite fingerprints them. Output goes to dist/ with content-hashed assets
 // (dist/assets/*) that can be cached forever on S3/CloudFront or Amplify.
 export default defineConfig({
   build: {

@@ -5,19 +5,15 @@ Static website for **MOAI** (brand of SUCOSTRUCT S.A.S. B.I.C., Guayaquil). Plai
 ## Project structure
 
 ```
-index.html               Home page (all copy and markup, SEO / Open Graph / JSON-LD tags)
-construccion/index.html  MOAI Construcción, served at /construccion/ (own stylesheet: src/styles/construccion.css)
-tecnologia/index.html    MOAI Tecnología (KAIRON, Ahú), served at /tecnologia/
+index.html               Home page (copy, markup, SEO / Open Graph / JSON-LD in <head>)
+construccion/index.html  MOAI Construcción, served at /construccion/ (tabs + WhatsApp form)
+tecnologia/index.html    MOAI Tecnología (Ahú, KAIRON), served at /tecnologia/
 equipo/index.html        Equipo (Guillermo Suco, José Suco Calle), served at /equipo/
-contacto/index.html      General contact form (opens WhatsApp with the message; script: src/scripts/contacto.js)
-src/
-  styles/header.css      Shared header and mobile menu (all pages)
-  styles/main.css        Design tokens, layout, components, responsive rules (breakpoint: 900px)
-  scripts/main.js        Menu, hero "frentes" tower, FAQ accordion, carousel, scroll reveal
-  styles/construccion.css, scripts/construccion.js   Styles and tabs/WhatsApp form for /construccion
-  assets/logos/          MOAI and Ahú logo SVGs
-  assets/fonts/          Self-hosted WOFF2 fonts (Archivo, Instrument Serif, JetBrains Mono, Bricolage Grotesque)
-  assets/images/         Optimized WebP photos in two sizes each (served via srcset)
+contacto/index.html      General contact form (opens WhatsApp with the message ready)
+assets/site.css          All styles (tokens, layout, components; breakpoint in the media queries at the end)
+assets/site.js           Mobile menu, scroll reveal, counters, plumb-line rail, tabs, WhatsApp forms
+assets/*.jpg|webp        Photos (Vite fingerprints them into dist/assets/)
+logos/                   MOAI and Ahú logo SVGs
 public/                  Copied as-is to the site root: favicons, og-*.jpg (one share image per page), images/ (stable photo URLs for structured data), robots.txt, sitemap.xml, llms.txt, 404.html
 infra/cloudformation.yml S3 + CloudFront stack
 scripts/deploy.sh        Uploads dist/ to S3 with correct cache headers and invalidates CloudFront
@@ -166,8 +162,9 @@ The site already ships with everything search engines and social platforms need 
 
 - **Domain:** canonical URL, Open Graph tags, `robots.txt` and `sitemap.xml` assume `https://www.moai.ec`. If the domain changes, update `index.html`, `public/robots.txt`, `public/sitemap.xml` and `public/llms.txt`.
 - **New pages:** add the HTML file to `build.rollupOptions.input` in `vite.config.js` and its URL to `public/sitemap.xml`. On Option B (S3 + CloudFront), a URL without a trailing slash such as `/construccion` needs a CloudFront Function that appends `/index.html`; Amplify answers it with a 301 to `/construccion/`, so canonical and links use the trailing slash.
-- **Header:** identical on every page (Inicio · Coaching · Construcción · Tecnología · Equipo + button). The button is "Conversemos" → `/contacto/` everywhere except `/construccion/`, where it reads "Solicitar visita técnica" → its own form (`#contacto`). `/contacto/?tema=coaching` (or consultoria, tecnologia, productos, diseno, construccion, otro) preselects the topic. Header styles in `src/styles/header.css`, imported by both `main.css` and `construccion.css`; the mobile menu script is `src/scripts/main.js`. The markup is repeated in each `index.html`, so a menu change must be made in all four files; mark the current page with `aria-current="page"`.
-- **Editing copy:** each page's text lives in its own `index.html`. The footer is shared by home, `/tecnologia/` and `/equipo/`; `/construccion/` keeps its own footer design.
-- **Structured data per page:** home = Organization, WebSite, WebPage, FAQPage; `/construccion/` = GeneralContractor with its three services and address; `/tecnologia/` = SoftwareApplication for KAIRON and Ahú; `/equipo/` = AboutPage with both Person entries. People and products use fixed `@id`s (`/equipo/#guillermo-suco`, `/tecnologia/#ahu`…) so pages reference each other; keep them stable. The FAQ also appears in the `FAQPage` JSON-LD block in `<head>`; keep both in sync.
-- **Images:** photos are pre-optimized WebP. To replace one, export it at the same widths (see file names in `src/assets/images/`) and keep the file names, or update the `src`/`srcset` in `index.html`.
+- **Header:** identical on every page (Construcción · Tecnología · Equipo · Contacto + "Solicitar evaluación técnica" → `/contacto/?tema=construccion`). The markup is repeated in each `index.html`, so a menu change must be made in all five files; mark the current page with `aria-current="page"`. Fonts load from Google Fonts (Archivo, Bricolage Grotesque, JetBrains Mono).
+- **Contact forms:** any `form[data-wa]` opens WhatsApp (+593 98 687 5121) with the message. `?tema=` preselects the option whose `data-t` matches: on `/contacto/` construccion, tecnologia, ahu, coaching, consultoria, diseno, direccion, otro; on `/construccion/` construccion, evaluamos, construimos, fiscalizamos, noclaro.
+- **Editing copy:** each page's text lives in its own `index.html`; header and footer are repeated in each one.
+- **Structured data per page:** home = Organization, WebSite, WebPage, FAQPage; `/construccion/` = GeneralContractor with its three services and address; `/tecnologia/` = SoftwareApplication for KAIRON and Ahú; `/equipo/` = AboutPage with both Person entries; `/contacto/` = ContactPage. People and products use fixed `@id`s (`/equipo/#guillermo-suco`, `/tecnologia/#ahu`…) so pages reference each other; keep them stable. The FAQ also appears in the `FAQPage` JSON-LD block in `<head>`; keep both in sync.
+- **Images:** page photos live in `assets/` and are referenced as `/assets/...`; Vite fingerprints them on build. The KAIRON photo on `/tecnologia/` uses `kairon-presentacion-900/1600.webp` via `srcset`. `public/images/` holds copies with stable URLs for the structured data and sitemap.
 - **Accessibility / motion:** animations are disabled for visitors with `prefers-reduced-motion`; content stays readable with JavaScript turned off.

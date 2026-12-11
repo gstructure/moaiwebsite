@@ -1,20 +1,20 @@
 # MOAI
 
-> MOAI es la marca comercial de SUCOSTRUCT S.A.S. B.I.C., una sociedad con sede en Guayaquil, Ecuador. Desarrolla soluciones en cuatro frentes: consultoría, tecnología, diseño y construcción. Lema: "Ideas con peso."
+> MOAI es la marca comercial de SUCOSTRUCT S.A.S. B.I.C., una sociedad con sede en Guayaquil, Ecuador. Desarrolla soluciones en cuatro frentes: construcción, tecnología, consultoría y diseño. Lema: "Ideas con peso."
 
 ## Páginas
 
-- [Inicio](https://www.moai.ec/): Los cuatro frentes de MOAI, su historia, el coaching cognitivo-conductual, la tecnología y la dirección.
-- [MOAI Construcción](https://www.moai.ec/construccion/): Ingeniería, construcción, fiscalización y control operativo para la industria, la logística y el sector inmobiliario del Guayas. Tres formas de entrar: Evaluamos, Construimos, Fiscalizamos. Dirigida por el Ing. José Suco Calle. Cobertura: Guayaquil, Samborondón, Daule y Durán.
+- [Inicio](https://www.moai.ec/): Ingeniería y construcción con criterio senior en campo (Evaluamos, Construimos, Fiscalizamos), el estándar MOAI frente a la constructora tradicional, los otros frentes (tecnología, coaching, diseño), la dirección y preguntas frecuentes.
+- [MOAI Construcción](https://www.moai.ec/construccion/): Ingeniería, construcción, fiscalización y control operativo para la industria, la logística y el sector inmobiliario del Guayas. Tres formas de entrar: Evaluamos, Construimos, Fiscalizamos. El Director Técnico, Ing. José Suco Calle, evalúa y supervisa en persona; control con metodología Lean Six Sigma. Cobertura: Guayaquil, Samborondón, Daule y Durán.
 - [MOAI Tecnología](https://www.moai.ec/tecnologia/): KAIRON (prototipo en pruebas) y Ahú (app de bienestar físico en alfa abierta). Ninguno es un servicio clínico.
-- [Contacto](https://www.moai.ec/contacto/): Formulario que abre WhatsApp con el mensaje listo; temas: consultoría, coaching, tecnología, KAIRON/Ahú, diseño, construcción y otros. Para visitas técnicas de obra, el formulario de /construccion/.
-- [Equipo](https://www.moai.ec/equipo/): Guillermo Suco, presidente y representante legal, y el Ing. José Suco Calle, director de MOAI Construcción. Trayectoria y obras seleccionadas.
+- [Contacto](https://www.moai.ec/contacto/): Formulario que abre WhatsApp con el mensaje listo; temas: construcción, software o IA, KAIRON/Ahú, coaching, consultoría, diseño, conversación directa con la dirección y otros. Para evaluaciones técnicas de obra, también el formulario de /construccion/.
+- [Equipo](https://www.moai.ec/equipo/): Guillermo Suco, presidente y representante legal, y el Ing. José Suco Calle, Director Técnico de MOAI Construcción. Trayectoria y proyectos seleccionados.
 
 ## Frentes
 
 - [MOAI Consultoría](https://www.moai.ec/#coaching): Consultoría y desarrollo de soluciones empresariales, con un servicio de coaching cognitivo-conductual no clínico para personas y equipos. No es psicoterapia, diagnóstico ni tratamiento.
 - [MOAI Tecnología](https://www.moai.ec/tecnologia/): Software, inteligencia artificial y productos digitales.
-- [MOAI Diseño](https://www.moai.ec/#frentes): Arquitectura y diseño. Espacios pensados para quienes los habitan.
+- [MOAI Diseño](https://www.moai.ec/contacto/?tema=diseno): Arquitectura y diseño. Espacios pensados para quienes los habitan.
 - [MOAI Construcción](https://www.moai.ec/construccion/): Obra civil, estructuras de acero y fiscalización.
 
 ## Productos
